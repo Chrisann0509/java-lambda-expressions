@@ -2,6 +2,10 @@ package com.java.lambda;
 
 interface Shape {
     void draw();
+
+    default void m1() {
+        System.out.println("m1 default method");
+    }
 }
 
 public class LambdaExample {
